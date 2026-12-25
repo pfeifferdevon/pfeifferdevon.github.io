@@ -151,6 +151,10 @@ p {
   object-fit: cover;
 }
 
+.empty {
+  margin-top: 0;
+}
+
 /* Experience */
 .job {
   display: grid;
