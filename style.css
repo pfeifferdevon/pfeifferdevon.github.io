@@ -24,6 +24,12 @@
   }
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -84,8 +90,7 @@ nav a {
   text-decoration: none;
 }
 
-nav a:hover,
-nav a[aria-current] {
+nav a:hover {
   text-decoration: underline;
   text-decoration-thickness: 2px;
 }
@@ -106,10 +111,6 @@ h2 {
 
 h1 {
   font-size: clamp(2.75rem, 7vw, 4rem);
-}
-
-h1 + .cards {
-  margin-top: 2rem;
 }
 
 h1 span {
